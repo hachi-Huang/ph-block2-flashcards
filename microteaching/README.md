@@ -11,6 +11,12 @@
 - 每類最多 4–6 個不同病例，優先 PathPresenter 與單一診斷；少數片源有限的診斷只有 1–2 張。
 - 進度保存在自己的瀏覽器，支援匯入／匯出；沒有作答資料上傳。單片分享網址使用 `?slide=切片編號`，開啟會直接顯示答案。
 
+## 歷屆跨考重點
+
+依使用者提供的《Micro III 考古 review.pdf》第 1–3、7–8 頁，標記前兩次片單中曾被 Micro III 考過的 6 項：PA0055 NET（4 屆）、PA0279 signet-ring cell carcinoma（2 屆）、PA0198 caseating granulomatous inflammation、PA0316 cryptococcosis、PA0100 malignant melanoma、PA0260 nasopharyngeal carcinoma（後四項各 1 屆）。新增「歷屆跨考」頁、題庫標記與搜尋關鍵字「歷屆跨考」。使用 `?tab=priority` 可直接開啟重點頁。
+
+鼻咽癌仍列重點提醒，看片器官維持原先五類範圍；第三次完整測驗仍逐項對應原片單 28 題。歷屆頻次僅代表該文件 B07–B11 的紀錄，B07 資料可能不完整；不代表未來命中率。公開網站僅包含整理後的項目與出處頁碼，未附原始 review PDF。
+
 ## 使用
 
 GitHub Pages 直接提供此資料夾的靜態檔案；也可使用另附的單檔 HTML。看片需要網路。三個片源均使用內建全片檢視器，影像仍由原站提供。
